@@ -47,10 +47,6 @@
 
 ## Architecture Decisions
 
-### 2025-10-18/19: Service Deployment
-**What:** Deployed Redis, Portainer, Uptime Kuma, PBS-API  
-**Why:** Improve WordPress performance, better container management, uptime monitoring  
-**How:** Docker compose + Traefik routing (see [Docker Wiki](../../tech/docker.md#traefik-patterns))
 
 **IP Allocation:**
 - Redis: 192.168.1.59
